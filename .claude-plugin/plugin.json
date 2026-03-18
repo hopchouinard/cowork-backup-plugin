@@ -1,0 +1,16 @@
+{
+  "name": "cowork-backup",
+  "version": "1.0.0",
+  "description": "Cross-platform Cowork session backup & restore. Detects your OS and installs the appropriate backup scripts and scheduler (LaunchAgent on macOS, systemd on Linux, Task Scheduler on Windows). One-command interactive restore.",
+  "author": {
+    "name": "Patrick Chouinard"
+  },
+  "license": "MIT",
+  "keywords": ["cowork", "backup", "restore", "sessions", "history"],
+  "skills": [
+    {
+      "name": "cowork-backup",
+      "path": "SKILL.md"
+    }
+  ]
+}
